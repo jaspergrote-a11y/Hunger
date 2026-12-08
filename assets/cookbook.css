@@ -45,6 +45,8 @@ body{background:#fff;color:#191919;font-size:16px}::selection{background:#e8e8e1
 [hidden]{display:none!important}
 .step-amounts{margin-top:10px!important;padding-top:8px;border-top:1px solid var(--line);font-size:.88em!important;line-height:1.55!important;color:var(--muted)}.step-amounts strong{color:var(--ink);font-weight:650}
 
+.original-note-gallery{margin:3.5rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--line,#d9d9d4)}.original-note-gallery>.section-kicker{margin:0 0 1.25rem}.original-note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;align-items:start}.original-note-grid figure{margin:0}.original-note-grid .reader-image.scan img{width:100%;height:auto;object-fit:contain;background:#f5f4ef}@media(max-width:700px){.original-note-grid{grid-template-columns:1fr}}
+
 /* Hunger / Modern: restrained neo-grotesque typography, same gallery and artwork. */
 :root{--headline:"Helvetica Neue",Helvetica,Arial,sans-serif;--serif:var(--headline)}
 h1,h2,h3,.wordmark span,.hero-caption strong,.cooking-intro{font-family:var(--headline);font-style:normal}
