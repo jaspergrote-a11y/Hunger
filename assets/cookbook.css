@@ -64,3 +64,4 @@ h1,h2,h3,.wordmark span,.hero-caption strong,.cooking-intro{font-family:var(--he
 .recipe-hero{grid-template-columns:1.45fr 1fr}.recipe-hero .reader-image>a{min-height:360px}.recipe-hero .reader-image img{max-height:560px;min-height:360px}.recipe-hero .reader-image figcaption{display:none}.recipe-hero:has(>.reader-image:only-child){max-width:980px}.recipe-hero>.reader-image:only-child img{max-height:620px}
 @media(max-width:850px){.recipe-hero{grid-template-columns:1fr 1fr}.recipe-hero .reader-image>a{min-height:300px}.recipe-hero .reader-image img{min-height:300px;max-height:480px}}
 @media(max-width:650px){.recipe-hero{grid-template-columns:1fr}.recipe-hero .reader-image>a{min-height:0}.recipe-hero .reader-image img{min-height:0;max-height:560px;aspect-ratio:4/3}}
+.hero-visual>.hero-caption{display:none}
