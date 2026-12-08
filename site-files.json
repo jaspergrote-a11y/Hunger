@@ -20,6 +20,7 @@
   "assets/illustrations/reference-v2/hummus.webp",
   "assets/illustrations/reference-v2/kartoffelgratin-source.png",
   "assets/illustrations/reference-v2/kartoffelgratin.webp",
+  "assets/illustrations/reference-v2/kartoffelsalat-essigdressing.webp",
   "assets/illustrations/reference-v2/laugenbrioche-buns-source.png",
   "assets/illustrations/reference-v2/laugenbrioche-buns.webp",
   "assets/illustrations/reference-v2/lebkuchen-source.png",
@@ -80,6 +81,7 @@
   "downloads/germknodel-mit-vanillesoe-12029.pdf",
   "downloads/hannes-linsen-mit-spatzle-fur-4-personen-47124.pdf",
   "downloads/kartoffelgratin-mit-knoblauch-und-rosmarin-76105.pdf",
+  "downloads/kartoffelsalat-mit-essigdressing-fur-2-kg-kartoffeln-76178.pdf",
   "downloads/laugenbrioche-buns-76107.pdf",
   "downloads/linseneintopf-mit-kurbis-12075.pdf",
   "downloads/manti-style-pasta-vegan-76106.pdf",
@@ -143,6 +145,7 @@
   "modern/rezepte/rezept-76110.html",
   "modern/rezepte/rezept-76111.html",
   "modern/rezepte/rezept-76112.html",
+  "modern/rezepte/rezept-76178.html",
   "modern/rezepte/rezept-900000001.html",
   "produkte.html",
   "produkte/produkt-11910.html",
@@ -179,5 +182,6 @@
   "rezepte/rezept-76110.html",
   "rezepte/rezept-76111.html",
   "rezepte/rezept-76112.html",
+  "rezepte/rezept-76178.html",
   "rezepte/rezept-900000001.html"
 ]
