@@ -1,0 +1,46 @@
+name: Publish Hunger
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare published website
+        run: |
+          python3 - <<'PYCODE'
+          import json, shutil
+          from pathlib import Path
+          root=Path('.').resolve()
+          out=Path('_site')
+          out.mkdir()
+          for relative in json.loads(Path('site-files.json').read_text()):
+              source=(root/relative).resolve()
+              if not source.is_relative_to(root) or not source.is_file():
+                  raise ValueError('Invalid website file: '+relative)
+              target=out/relative
+              target.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copy2(source,target)
+          if not (out/'index.html').is_file():
+              raise RuntimeError('Missing cookbook homepage')
+          PYCODE
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5
